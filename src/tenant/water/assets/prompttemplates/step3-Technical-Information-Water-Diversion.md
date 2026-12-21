@@ -15,6 +15,11 @@ Water Diversion fields:
 ## Do you currently hold another valid Water Licence? - `WSLICDoYouHoldAnotherLicense`
 Even if it's unrelated we like to know about it, they all count.
 
+## Water reservations and allocation notations warning - `InstructionsGWPurposesHeader`
+The warning at the top of this page reminds applicants that water reservations or water allocation notations can affect applications on certain sources, and to review them before submitting. It is a general reminder for every applicant: it does not mean their source has a reservation or notation, and this page does not check their source.
+- Water reservations: https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-reservations
+- Water allocation notations: https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-allocation-notations
+
 # Task Instructions
 - **strict** - Return JSON response for suggested form elements as indicated below
 
