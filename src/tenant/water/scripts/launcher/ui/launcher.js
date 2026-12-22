@@ -25,11 +25,11 @@ const SEEN_VALUE = '1';
 
 export const LAUNCHER_CONTENT = {
     /**
-     * Reads as the question the user would ask rather than the name of the thing
-     * that answers it. The product name is introduced inside the assistant, where
-     * there is room to say what it is, so PRODUCT_NAME is not used here.
+     * Names the tool and what it is for, so applicants can tell what the button
+     * opens before pressing it. It is also the button's accessible name: the button
+     * has no aria-label, so screen readers announce this text.
      */
-    label: 'How can I help?',
+    label: 'Application Assistant',
     tooltip: 'Select the icon anytime for help with your application.',
     /**
      * Sits inside the bubble rather than on a native tooltip, so it cannot compete

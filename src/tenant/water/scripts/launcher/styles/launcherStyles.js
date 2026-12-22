@@ -31,9 +31,9 @@ export const LAUNCHER_STYLES = `
         }
 
         /* 2. Button -------------------------------------------------------------
-           Width hugs the label: 12px of padding either side of "How can I help?" at
-           16px bold comes to the design's 150px, and a fixed width would clip the
-           label wherever BC Sans is unavailable. Height is 12 + 22 + 12 = 46px. */
+           Width hugs the label: 12px of padding either side of "Application
+           Assistant" at 16px bold, and a fixed width would clip the label wherever
+           BC Sans is unavailable. Height is 12 + 22 + 12 = 46px. */
         .wp-chat-button {
             display: flex;
             align-items: center;
