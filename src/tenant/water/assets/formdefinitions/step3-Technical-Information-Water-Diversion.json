@@ -6,7 +6,7 @@
             "type": "string",
             "id": "InstructionsGWPurposesHeader",
             "title": "Water reservations and allocation notations warning",
-            "description": "Warning shown at the top of the Water Diversion page: There may be water reservations (https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-reservations) or water allocation notations (https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-allocation-notations) that can affect applications on certain sources. Please ensure that you have reviewed these prior to submitting your application.",
+            "description": "Warning shown at the top of the Water Diversion page: There may be water reservations (https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-reservations) or water allocation notations (https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-allocation-notations) that can affect applications on certain sources. Please ensure that you have reviewed these prior to submitting your application."
         },
         "WSLICDoYouHoldAnotherLicense": {
             "type": "radio",
