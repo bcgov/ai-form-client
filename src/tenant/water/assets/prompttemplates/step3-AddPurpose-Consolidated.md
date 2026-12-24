@@ -64,6 +64,10 @@ Details may come in one message or across several. History may also hold other p
         map to **PurposeUseSector**: "Irrigation" and **PurposeUse**:
         - "Irrigation - Water conveyed by local provider for Irrigation purposes" if the user says the water is conveyed, supplied, or delivered by a local provider
         - "Irrigation" otherwise.
+    - **Irrigation scope**: Irrigation covers only water used on cultivated land or hay meadows to nourish crops, or on pasture to nourish forage. Watering lawns, golf courses, sports fields or parks is not Irrigation.
+    - **Lawn, Fairway and Garden (outside pilot)**: If the user mentions watering a golf course, sports field, park or similar property, a commercial lawn, or an ornamental garden that is not next to a home (or a garden next to a home that is larger than 1 000 m²), this is NOT Irrigation.
+        - Tell the user to choose **Industrial** as the purpose and **Lawn, Fairway and Garden** as the sub-purpose.
+        - This is outside the pilot: do not fill any fields, do not give the BC Agriculture Water Calculator guidance, and tell them to contact FrontCounter BC for more details.
     - **Historical Data**: Always build field values from the conversation history as described in **Conversation History Rule**. When livestock type, count, or period comes from history, use those values in the `Livestock water-consumption MCP tool` call.
     - **NumberOfStock**: Extract only the numeric value from the user's mention of animal count (e.g. "40 cows" → `40`, "two hundred ostriches" → `200`). Always map as a plain whole number — never include decimals, the animal name, or any string.
     - **TypeOfStock**: Map the animal mentioned by the user to the closest matching value from the **TypeOfStock** enum list: `Beef`, `Dairy`, `Sheep and Goats`, `Bison, Horse, Mule`, `Swine`, `Poultry`, `Ostrich`, `Deer, Llama, Alpaca`, `Elk, Donkey`, `Other/Mixture`. 
