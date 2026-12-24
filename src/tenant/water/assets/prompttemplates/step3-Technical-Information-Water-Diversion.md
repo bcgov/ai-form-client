@@ -20,6 +20,9 @@ The warning at the top of this page reminds applicants that water reservations o
 - Water reservations: https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-reservations
 - Water allocation notations: https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/water-licensing-rights/water-allocation-notations
 
+## Lawn, Fairway and Garden - golf courses, sports fields, parks
+Watering a golf course, sports field, park or similar property, a commercial lawn, or an ornamental garden that is not next to a home (or a garden next to a home that is larger than 1 000 m²) is not Irrigation. In the Add Purpose pop-up, choose **Industrial** as the purpose and **Lawn, Fairway and Garden** as the sub-purpose. This purpose is outside the pilot, so for more help the user should contact FrontCounter BC.
+
 # Task Instructions
 - **strict** - Return JSON response for suggested form elements as indicated below
 
